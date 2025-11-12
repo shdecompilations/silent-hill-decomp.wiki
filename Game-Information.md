@@ -20,26 +20,30 @@ Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary forma
 
 ## Game Builds
 
+In addition to the region-specific releases, several pre-release demos were distributed to the public, along with prototypes and press builds that were later made available online.
+
+All known releases are listed in the table below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool can extract data from each version included here.
+
+There are also some unverified or undumped versions, such as the _Hong Kong/Asia_ release seen in some collections. These are listed in the **Unknown Releases** section.
+
 ### Known Releases
 
-Some pre-release demos were released during development of the game and the game received many retail releases with differences as well some prototypes and press demos has been released throughout the time. A table of known releases is listed below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool supports extracting from each version listed here.
-
 > [!NOTE]  
-> This repo only targets the **Silent Hill (U) v1.1** release, though other releases give insights into parts of the code or include code/data which may be useful for the decompilation.
+> This repo only targets the **Silent Hill (U) v1.1** release, though other releases may provide insights into parts of the code or include code/data which may be useful for the decompilation.
 
 | Date (YY-MM-DD) | Title | Game/disc code | Notes |
 |-|-|-|-|
 |  | **Partial Demos** |  |  |
-| 98-10-19 | Official Playstation Magazine Demo 16 (U) | SCUS-94278 | WKS.XE/XAS.XE containers, Built with debug features enabled. |
+| 98-10-19 | Official Playstation Magazine Demo 16 (U) | SCUS-94278 | WKS.XE/XAS.XE containers, Built with debug strings enabled. |
 | 98-11-06 | Famitsuu Wave 2gatsu-gou Vol. 7 (J) | SLPM-80366 | WKS./XAS. containers. |
 | 98-11-06 | Silent Hill Trial Version (J) | SLPM-80363 | AKA Silent Hill Taikenban. |
 | 98-12-09 | Silent Hill Demo (G) | SLED-01774 | Demo video, only `MOVIESYS`/`movie_main` code. |
 | 98-12-16 | Silent Hill Demo (E) | SLED-01735 | - |
-| 99-01-16 | Silent Hill Demo CD (U) | SLUS-90050 | Built with debug features enabled. |
+| 99-01-16 | Silent Hill Demo CD (U) | SLUS-90050 | Built with debug strings enabled. |
 | 99-06-08 | Playstation Zone CD Vol. 10 (G) | SLED-02190 | WKS./XAS. containers, later reissued as `SCED-02420` & `SCED-04082` |
 | 99-06-16 | Silent Hill Demo (E) | SLED-02186 | - |
 |  | **Prototypes** |  |  |
-| 98-11-24 | Silent Hill Preview (U) | SLUS-45678 | WKS. container, includes `FILEINFO.H`, volume dated 98-10-24? Built with debug features enabled. |
+| 98-11-24 | Silent Hill Preview (U) | SLUS-45678 | WKS. container, includes `FILEINFO.H`, volume dated 98-10-24? Built with debug strings enabled. |
 | 99-01-07 | Silent Hill Review (U) | SLUS-00707 | WKS. container. |
 | 99-01-17 | Silent Hill Trade Demo (U) | SLUS-80707 | Redump mentions "anti-modchip"? |
 | 99-01-22 | Silent Hill Beta (U) | SLUS-00707 | "Russian Bootleg", possibly scene pre-release. |
