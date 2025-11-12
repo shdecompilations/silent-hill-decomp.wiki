@@ -20,11 +20,11 @@ Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary forma
 
 ## Game Builds
 
-In addition to the region-specific releases, several pre-release demos were distributed to the public, along with prototypes and press builds that were later made available online.
+_Silent Hill_ had several releases across different regions, some pre-release demos were also distributed to the public, along with prototypes and press builds that were later made available online.
 
 All known releases are listed in the table below. The [silentassets](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/silentassets/extract.py) tool can extract data from each version included here.
 
-There are also some unverified or undumped versions, such as the _Hong Kong/Asia_ release seen in some collections. These are listed in the **Unknown Releases** section.
+There are also some **unverified or undumped versions**, such as the _Hong Kong/Asia_ release seen in some collections. These are listed in the **Unknown Releases** section.
 
 ### Known Releases
 
