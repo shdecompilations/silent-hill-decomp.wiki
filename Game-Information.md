@@ -4,7 +4,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 ## SDK
 
 - Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](https://github.com/Vatuu/silent-hill-decomp/tree/master/lib/versions.txt)
-- The **Official Playstation Magazine Demo 16 (U)/OPM16** uses an previous version of the SDK.
+- The **Official Playstation Magazine Demo 16 (U)/OPM16** uses a previous version of the SDK.
 
 ## Libraries
 
