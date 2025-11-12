@@ -49,11 +49,11 @@ Once the build has finished, a folder named `build` will be generated and a chec
 
 Make rules available:
 * `build`: Builds the executable and overlays. After compilation, it compares checksums with the original files.
-* * `reset-build`: Forcely rebuilds all the C code of the executable and overlays. After compilation, it compares checksums with the original files.
-* * `clean-build`: Renegerates the project configuration and builds the executable and overlays. After compilation, it compares checksums with the original files.
+  * `reset-build`: Forcely rebuilds all the C code of the executable and overlays. After compilation, it compares checksums with the original files.
+  * `clean-build`: Renegerates the project configuration and builds the executable and overlays. After compilation, it compares checksums with the original files.
 * `progress`: Builds the code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
-* * `reset-progress`: Forcely rebuilds all the C code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
-* * `clean-progress`: Renegerates and builds the project configuration and builds the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow. This command doesn't affect previously generated Objdiff target files.
+  * `reset-progress`: Forcely rebuilds all the C code of the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow.
+  * `clean-progress`: Renegerates and builds the project configuration and builds the executable and overlays without producing a complete final binary. This command is intended to be use alongisde Objdiff workflow. This command doesn't affect previously generated Objdiff target files.
 * `objdiff-config`: Generates project configuration for [Objdiff.](https://github.com/encounter/objdiff)
 * `compilation-test`: Runs both progress and matching build processes and checks if any of them fails.
 
