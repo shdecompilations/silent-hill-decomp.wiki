@@ -1,13 +1,13 @@
 
-This is a really basic guide for using **decomp.me** to create matching function decompilations. In case of working in map functions we recommend looking to [map tool](https://github.com/Vatuu/silent-hill-decomp/wiki/Tooling#Map_Tool) guides as maps contain shared function among each other.
+This is a basic guide for using **decomp.me** to create matching function decompilations. For functions inside map files refer to the [map tool](https://github.com/Vatuu/silent-hill-decomp/wiki/Tooling#Map_Tool) guide for information about sharing functions between maps.
 
-## Get function assembly
+## Fetch function assembly
 
-Look for function of your interest that is inserted through a macro named `INCLUDE_ASM`.
+Look for the `INCLUDE_ASM` macro of the function you're interested in:
 
 `INCLUDE_ASM("asm/bodyprog/nonmatchings/bodyprog_80070B84", func_80071620)`
 
-Go to the repo folder and follow the path indicated by the function, there you will find a file with the function name with the \*.s extension, copy the content of the file and follow to the next section.
+The first parameter is the folder containing the assembly file, in that folder you should find a file with the function name with a \*.s extension, copy the content of the file and follow to the next section.
 
 ## **[decomp.me](https://decomp.me/)** / **[m2c](https://github.com/matt-kempster/m2c)**
 
