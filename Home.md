@@ -11,5 +11,5 @@ Here you will find guides and additional information about the project.
 * [Project's File Organization](https://github.com/Vatuu/silent-hill-decomp/wiki/Organization)
 
 ## Additional Information
-* [Game Versions Information](https://github.com/Vatuu/silent-hill-decomp/wiki/Game_Information)
+* [Game Versions Information](https://github.com/Vatuu/silent-hill-decomp/wiki/Game-Information)
 * [Game File Formats Information](https://github.com/Vatuu/silent-hill-decomp/wiki/File_Formats)
