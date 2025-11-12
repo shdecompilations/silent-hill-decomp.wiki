@@ -7,7 +7,7 @@ Look for the `INCLUDE_ASM` macro of the function you're interested in:
 
 `INCLUDE_ASM("asm/bodyprog/nonmatchings/bodyprog_80070B84", func_80071620)`
 
-The first parameter is the folder containing the assembly file, in that folder you should find a file with the function name with a \*.s extension, copy the content of the file and follow to the next section.
+The first parameter is the folder containing the assembly file, in that folder you should find a file with the function name with a \*.s extension, copy the contents of that file and follow the next section.
 
 ## **[decomp.me](https://decomp.me/)** / **[m2c](https://github.com/matt-kempster/m2c)**
 
@@ -19,7 +19,7 @@ Each scratch is also publicly viewable and forkable, making it easy to collabora
 > If you have a GitHub account you may want to login to it on decomp.me first, so scratches can be credited to you.
 
 > [!WARNING]
-> It is recommended to check if the function you are working on haven't been previously decompiled and matched.
+> It's recommended to try searching decomp.me for the function you want to work on first, others may have already made some progress on it.
 
 - On the decomp.me page, head to **New scratch** > Click **PlayStation** option > Under Presets, select **Silent Hill**
 
@@ -44,10 +44,10 @@ This will try to create a scratch for you with decompiled output using `m2c`. Th
 
 ### Jump tables
 
-If the function uses jump tables, decomp.me/m2c will ask for jtbl data before it can decompile:
+In some cases where the function uses jump tables, decomp.me/m2c may ask for jtbl data before it can decompile:
 
 - In this case, delete the scratch and start over with a new one.
-- Before the function's assembly, include the jtbl_XXXX data that m2c requested (can usually be found in one of the `.rodata.s` file for the `.c`):
+- Before the function's assembly, include the jtbl_XXXX data that m2c requested (can usually be found either as a separate `.s` file, or in one of the `.rodata.s` file for the `.c`):
 
   ```asm
   .set noat      /* allow manual use of $at */
@@ -60,12 +60,10 @@ If the function uses jump tables, decomp.me/m2c will ask for jtbl data before it
   ; original function code here (`glabel func_XXXX` through `.size func_XXXX`)
   ```
 
-The file the `INCLUDE_ASM` points to always include this, however, the assembly counterpart of the C files (used for Objdiff comparison) doesn't come with them.
-
 ### .rodata / code offset mismatch
 
-If the function makes use of .rodata, you may notice the .rodata offsets can be wildly different compared to the original ASM. If they appear in blue, this happens because the context includes code for other functions that have their own .rodata, causing that to be added before the .rodata of the function you're working on.
+The context from `m2ctx` will also contain function code from the input .c file, this code can cause rodata / code offsets to be mismatched from the original assembly, causing them to appear in blue, and sometimes affecting the match percentage.
 
-This is an easy fix: simply edit the context and remove all function code after the function and struct declarations. Note that static inlines can usually be left in the context, unless those are causing decompilation issues.
+This is an easy fix: simply edit the context and remove all function code after the function and struct declarations. Note that static inlines can usually be left in the context, unless those also cause decompilation issues.
 
 Code offsets can also be affected by the same thing, causing branch targets to appear in blue despite pointing to the same code. The same fix can resolve them.
