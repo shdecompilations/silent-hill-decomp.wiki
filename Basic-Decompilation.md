@@ -40,7 +40,7 @@ Each scratch is also publicly viewable and forkable, making it easy to collabora
 This will try to create a scratch for you with decompiled output using `m2c`. The result tend to variate, sometimes it can make very closely matching C code, most of the time it create a decently enough result to get an idea to start working from and in case of a large function or one that uses many macros or inlinement it can require too much work.
 
 > [!NOTE]
-> When working on non-engine overlay functions, add the overlay name to the beginning of the scratch (a comment like `// MAP0_S00`, or a `#define MAP0_S00` define), this help keep track of each function.
+> When working on non-engine overlay functions, add the overlay name to the beginning of the scratch (a comment like `// MAP0_S00`, or a `#define MAP0_S00` define), this will help keep track of each function.
 
 ### Jump tables
 
