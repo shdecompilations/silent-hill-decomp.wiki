@@ -61,7 +61,7 @@ Ghidra supports MIPS disassembly/decompilation, but a loader extension is needed
 
 - Make sure the decomp repo has been cloned and setup with `make setup`.
 
-- Copy our [LoadSHOverlays.py](/tools/ghidra_scripts/LoadSHOverlays.py) script into **Ghidra/Features/Jython/ghidra_scripts/** folder.
+- Copy our [LoadSHOverlays.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/ghidra_scripts/LoadSHOverlays.py) script into **Ghidra/Features/Jython/ghidra_scripts/** folder.
 
 - Download the latest loader extension for your Ghidra version: [https://github.com/lab313ru/ghidra\_psx\_ldr](https://github.com/lab313ru/ghidra_psx_ldr)
 
@@ -89,10 +89,10 @@ After analysis has completed most functions should be identified and viewable in
 
 Ghidra includes the ability to parse C headers into datatypes that are usable in the disassembly. However, it is unable to match functions with the function definitions from the header by itself, requiring a script to make use of them.
 
-- Copy the [silent-hill-decomp.prf](/tools/ghidra_scripts/silent-hill-decomp.prf) file from the repo to Ghidra's `parserprofiles` folder.
+- Copy the [silent-hill-decomp.prf](https://github.com/Vatuu/silent-hill-decomp/tree/master/Vatuu/silent-hill-decomp/tools/ghidra_scripts/silent-hill-decomp.prf) file from the repo to Ghidra's `parserprofiles` folder.
 
    * (`%AppData%/ghidra/ghidra_XXX_PUBLIC/parserprofiles/` or `Ghidra/Features/Base/data/parserprofiles/`)
-- Copy the [LoadSHFuncdefs.py](/tools/ghidra_scripts/LoadSHFuncdefs.py) script into the **Ghidra/Features/Jython/ghidra_scripts/** folder.
+- Copy the [LoadSHFuncdefs.py](https://github.com/Vatuu/silent-hill-decomp/tree/master/tools/ghidra_scripts/LoadSHFuncdefs.py) script into the **Ghidra/Features/Jython/ghidra_scripts/** folder.
 - After loading Silent Hill in with the `LoadSHOverlays.py` script above, go to **File > Parse C Source**.
 - Select `silent-hill-decomp.prf` in the **Parse Configuration** dropdown menu.
 - In the **Include Paths** section, double-click each of the paths and change them to use the correct repo path.
