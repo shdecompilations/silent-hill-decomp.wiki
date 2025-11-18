@@ -87,7 +87,7 @@ By default the Makefile will consider the variables `BUILD_*` variables in Addit
 
 ### Build the code - Ninja
 Run `python3 ninja_config.py -iso_e` to extract needed assets and code from the binary.
-If the extraction was successful, run `python3 ninja_config.py` to generate the `build.ninja` file and then `ninja` to build.
+If the extraction was successful, run `python3 -X utf8 ninja_config.py` to generate the `build.ninja` file and then `ninja` to build.
 Once the build has finished, a folder named `build` will be generated and a checksum check will be displayed in the command prompt.
 
 ninja_config.py arguments available:
