@@ -9,6 +9,8 @@ Look for the `INCLUDE_ASM` macro of the function you're interested in:
 
 The first parameter is the folder containing the assembly file, in that folder you should find a file with the function name with a \*.s extension, copy the contents of that file and follow the next section.
 
+You can also run `./tools/func_rater.py` to see the current unmatched functions ranked by estimated difficulty. Some of the easier ones near the bottom could be good starting points for learning to decompile.
+
 ## **[decomp.me](https://decomp.me/)** / **[m2c](https://github.com/matt-kempster/m2c)**
 
 decomp.me allows decompiling functions using m2c, while providing a live diff view that compares the compiled C code against the original assembly, letting you edit C code directly in the browser and see the changes in real time.
