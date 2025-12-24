@@ -1,6 +1,8 @@
 The project building can be handled in two ways: through Makefile (recommended) or Ninja. Both can be compiled in Linux and Windows, however, Makefile requires some Unix handler in order to work on Windows, for this project we use WSL2, and Ninja can be built natively in both Windows and Linux.
 
-At the moment of writing this setup guide, the project only supports the NTSC-U 1.1 release. The project intends to add support to other retail releases, however.
+IMPORTANT: As for december 2025 native Windows compilation have been broke.
+
+At the moment of writing this setup guide, the project only supports the NTSC-U 1.1 release. The project intends to add support to other retail releases.
 
 ## Setup - Linux/Windows (WSL2) (Makefile & Ninja)
 
