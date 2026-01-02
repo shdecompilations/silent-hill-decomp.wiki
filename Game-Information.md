@@ -45,10 +45,10 @@ There are also some **unverified or undumped versions**, such as the _Hong Kong/
 |  | **Prototypes** |  |  |
 | 98-11-24 | Silent Hill Preview (U) | SLUS-45678 | WKS. container, includes `FILEINFO.H`, volume dated 98-10-24? Built with debug strings enabled. |
 | 99-01-07 | Silent Hill Review (U) | SLUS-00707 | WKS. container. |
-| 99-01-17 | Silent Hill Trade Demo (U) | SLUS-80707 | Redump mentions "anti-modchip"? |
+| 99-01-17 | Silent Hill Trade Demo (U) | SLUS-80707 | Anti-modchip code inside `KONAMI.BIN`. |
 | 99-01-22 | Silent Hill Beta (U) | SLUS-00707 | "Russian Bootleg", possibly scene pre-release. |
 |  | **Final Versions** |  |  |
-| 99-01-26 | Silent Hill (J) | SLPM-86192 | Rev 0 |
+| 99-01-26 | Silent Hill (J) | SLPM-86192 | Rev 0, calls anti-modchip code inside `HP_SAFE1`/`S__SAFE2` files. |
 | 99-02-10 | Silent Hill (U) | SLUS-00707 | v1.1 |
 | 99-06-02 | Silent Hill (J) | SLPM-86192 | Rev 1, fixed Larval Stalker / Aglaophotis glitch. |
 | 99-06-07 | Silent Hill (E) | SLES-01514 | - |
