@@ -79,6 +79,7 @@ By default the Makefile will consider the variables `BUILD_*` variables in Addit
 * `CRE` - Build the credits screen overlay (STF_ROLL.BIN)
 * `OPT` - Build the options screen overlay (OPTIONS.BIN)
 * `SAV` - Build the save screen overlay (SAVELOAD.BIN)
+* `ITM` - Build the item strings overlays (Only available for the PAL 1.0 release)
 * `MAP` - Build all maps overlays
 * `MXX` - Build an individual or a set of map overlays. For an individual overlay change both XX to the number of the overlay targetting (For example: `M00=1` for `MAP0_S00.BIN`). For a set of map overlays change the second X (For example: `M0X=1` for `MAP0_S00.BIN, MAP0_S01.BIN and MAP0_S02.BIN`).
 
@@ -96,7 +97,7 @@ ninja_config.py arguments available:
 * `-sc/--skip_checksum`: Skip checksum check.
 * `-nm/--non_matching`: The generated `ninja.build` will compiled the game overlays and executable with inserted non-matching code.
 * `-obj/--objdiff_config`: Generate setup for both matching build and Objdiff. Use `ninja -f matching.ninja` to build the matching files, otherwise it will use the base `build.ninja` file which will only compile the working split.
-* `-ver/--game_version`: Specify the version of the game that is being work on.
+* `-ver/--game_version`: Specify the version of the game that is being work on. (USA = NTSC 1.1 Release, EUR = PAL 1.0 Release, JAP0 = NTSC-J 1.0 Release, JAP1 = NTSC-J 1.1 Release, JAP2 = NTSC-J 1.2 Release)
 
 By default the configuration file will build the executable and all overlays, but we have an additional argument that allows to compile a specific overlay or set of them. This argument is `-set/--setup` which requires any of the 3 letters listed arguments below to work on:
 * `EXE` - Build the executable
@@ -107,6 +108,7 @@ By default the configuration file will build the executable and all overlays, bu
 * `CRE` - Build the credits screen overlay (STF_ROLL.BIN)
 * `OPT` - Build the options screen overlay (OPTIONS.BIN)
 * `SAV` - Build the save screen overlay (SAVELOAD.BIN)
+* `ITM` - Build the item strings overlays (Only available for the PAL 1.0 release)
 * `MAP` - Build all maps overlays
 * `MXX` - Build an individual or a set of map overlays. For an individual overlay change both XX to the number of the overlay targetting (For example: `-set M00` for `MAP0_S00.BIN`). For a set of map overlays change the second X (For example: `-set M0X` for `MAP0_S00.BIN, MAP0_S01.BIN and MAP0_S02.BIN`).
 
@@ -153,7 +155,7 @@ ninja_config.py arguments available:
 * `-nm/--non_matching`: The generated `ninja.build` will compiled the game overlays and executable with inserted non-matching code.
 * `-obj/--objdiff_config`: Generate setup for Objdiff.
 * `-nall/--ninja_all`: Builds setup for both matching build and Objdiff. Use `ninja -f matching.ninja` to build the matching files.
-* `-ver/--game_version`: Specify the version of the game that is being work on. (USA = NTSC 1.1 Release, EUR = PAL 1.0 Release, JAP0 = NTSC-J 1.0 Release, JAP1 = NTSC-J 1.1 Release, JAP2 = NTSC-J 1.2 Release)
+* `-ver/--game_version`: Specify the version of the game that is being work on. (USA = NTSC 1.1 Release, EUR = PAL 1.0 Release, JAP0 = NTSC-J 1.0 Release, JAP1 = NTSC-J 1.1 Release, JAP2 = NTSC-J 1.2 Release, ALL = All previously listed releases)
 
 By default the configuration file will build the executable and all overlays, but we have an additional argument that allows to compile a specific overlay or set of them. This argument is `-set/--setup` which requires any of the 3 letters listed arguments below to work on:
 * `EXE` - Build the executable
