@@ -14,7 +14,7 @@ The table below summarizes each file format encountered so far, their known or s
 |-|-|-|
 | .ANM | Animation data | [anm.ksy](https://github.com/laura-a-n-n/silent-hill-museum/blob/main/ksy/sh1anm.ksy) |
 | .BIN | Overlay code, loaded into memory when needed by the game. | - |
-| .CMP | Unknown, found in 'TEST' folder, compressed? | - |
+| .CMP | LZSS-compressed data, unused by game. | [lzss.c](https://github.com/Vatuu/silent-hill-decomp/blob/master/src/screens/b_konami/lzss.c) |
 | .DAT | Data for demo playback, contains button states for each frame. | - |
 | .DMS | Cutscene keyframe data. | [sh1_dms.bt](https://github.com/Vatuu/silent-hill-decomp/tree/master/docs/file_formats/sh1_dms.bt) |
 | .ILM | Skeletal models. | [sh1_model.bt](https://github.com/Sparagas/Silent-Hill/blob/main/010%20Editor%20-%20Binary%20Templates/sh1_model.bt) by Sparagas |
