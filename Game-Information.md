@@ -4,7 +4,10 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 ## SDK
 
 - Psy-Q Version: 4.4.0, with some 4.3.0 / 4.3.1 libraries, based on SDK `printver` output: [versions.txt](https://github.com/Vatuu/silent-hill-decomp/tree/master/lib/versions.txt)
+
 - The **Official Playstation Magazine Demo 16 (U)/OPM16** uses a previous version of the SDK.
+
+- Copy protection: in certain releases Sony `safechk.obj` is used to detect modchips, and display a "console has been modified" error (even on legit copies of the game, when a modchip is installed). Code for this is located inside `HP_SAFE1` and `S__SAFE2` overlay files, encrypted and LZSS-compressed, with the two overlay files having very slight changes between them.
 
 ## Libraries
 
