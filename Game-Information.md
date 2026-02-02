@@ -7,7 +7,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 - The **Official Playstation Magazine Demo 16 (U)/OPM16** uses a previous version of the SDK.
 
-- Certain releases use Sony `safechk.obj` to detect modchips, and display a "console has been modified" error (even on legit copies of the game, when a non-stealth modchip is installed). Code for this is located inside `HP_SAFE1` and `S__SAFE2` overlay files that are encrypted and LZSS-compressed, with the two overlay files having very slight changes between them.
+- Certain releases use Sony `safechk.obj` to detect modchips, and display a "console has been modified" error when a non-stealth modchip is installed (even on legit copies of the game!). Code for this is located inside `HP_SAFE1` and `S__SAFE2` overlay files that are encrypted and LZSS-compressed, with the two overlay files having very slight changes between them.
 
 ## Libraries
 
