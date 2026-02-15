@@ -30,7 +30,7 @@ The table below summarizes each file format encountered so far, their known or s
 ### `SILENT.` & `HILL.` Containers
 The game keeps all of its data merged together inside the `SILENT.` and `HILL.` files on the game disc. `SILENT.` contains data/overlay files, while `HILL.` contains XA audio & video.
 
-These containers have no header or file table inside it, instead the list of files is kept in the main executable, in a [slightly-transformed way](https://github.com/Vatuu/silent-hill-decomp/src/main/filetable.c.inc).
+These containers have no header or file table inside it, instead the list of files is kept in the main executable, in a [slightly-transformed way](https://github.com/Vatuu/silent-hill-decomp/src/main/filetable.c.USA.inc).
 
 The game itself usually refers to each file by its index in the table, and uses the table to find which sector to seek to in order to read the file.
 
