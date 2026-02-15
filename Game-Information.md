@@ -19,7 +19,7 @@ A collection of all sorts of relevant information regarding the setup, dependenc
 
 ## File Formats
 
-Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/Vatuu/silent-hill-decomp/wiki/File_Formats) document.
+Game uses a mixture of custom file formats and some PSY-Q/Sony proprietary formats, more information in [File Formats](https://github.com/Vatuu/silent-hill-decomp/wiki/File-Formats) document.
 
 ## Game Builds
 
