@@ -35,13 +35,13 @@ The build process has the following requirements:
 > [!NOTE]
 > Run `python -m ensurepip` after installing Python in order to get pip
 
-### Clone the repository
+## Clone the repository
 Clone `https://github.com/Vatuu/silent-hill-decomp` to your desired directory. **Make sure to clone recursively!**
 ```bash
 git clone --recursive https://github.com/Vatuu/silent-hill-decomp.git && cd silent-hill-decomp
 ```
 
-### Place the ROM
+## Place the ROM
 You will need to provide your own ROM dump of the NTSC-U 1.1 version of the game. If dumped correctly, you will have a `.BIN` file with the SHA1 hash `34278D31D9B9B12B3B5DB5E45BCBE548991ECBC7` (616,494,480 Bytes / 587 MiB).
 
 After dumping, the `.BIN` file must be placed as `rom/image/SLUS-00707.bin` in the repo.
@@ -67,10 +67,14 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-### Build the code - Makefile
+## Build the code 
+### Makefile
 Run `make setup` to extract needed assets and code from the binary.
 If the setup was successful, run `make` to build.
 Once the build has finished, a folder named `build` will be generated and a checksum check will be displayed in the command prompt.
+
+> [!NOTE]
+> `clean-build/clean-progress` is obligatory if the decompilation configuration files inside the `configs` folder or the `Makefile` have been modified when intending to work on different overlays.
 
 Make rules available:
 * `build`: Builds the executable and overlays. After compilation, it compares checksums with the original files.
@@ -106,10 +110,7 @@ By default the Makefile will consider the variables `BUILD_*` variables in Addit
 * `MAP` - Build all maps overlays
 * `MXX` - Build an individual or a set of map overlays. For an individual overlay change both XX to the number of the overlay targetting (For example: `M00=1` for `MAP0_S00.BIN`). For a set of map overlays change the second X (For example: `M0X=1` for `MAP0_S00.BIN, MAP0_S01.BIN and MAP0_S02.BIN`).
 
-> [!NOTE]
-> `clean-build/clean-progress/compilation-test` is obligatory if the decompilation configuration files inside the `configs` folder or the `Makefile` have been modified when intending to work on different overlays.
-
-### Build the code - Ninja
+### Ninja
 
 > [!NOTE]
 > * Makefile is mainly used by current decompilation maintainers, therefore, Ninja build may tend to be broken unexpectedly.
