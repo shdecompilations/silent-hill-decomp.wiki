@@ -227,6 +227,24 @@ typedef struct _MyStruct
 STATIC_ASSERT_SIZEOF(s_MyStruct, 810);
 ```
 
+If all the fields from the struct and most or all code using it have been recognized then remove the hexadecimal offset suffix and add a comment with the hexadecimal offset position previous the field definition. If the struct contain multiple pads or unrecognized fields then keep the hexadeciaml offset.
+
+Example:
+```C
+typedef struct _EventStruct
+{
+    /** 0x00 */ s32 time;
+    /** 0x04 */ s16 id;
+    /** 0x06 */ s16 targetId;
+    /** 0x08 */ s32 __pad_8;
+    /** 0x0C */ s32 unk_C;
+    /** 0x10 */ s_AnotherStruct unk_10;
+    /** 0x30 */ s32 __pad_30;
+    /** 0x34 */ s32 status;
+} s_EventStruct;
+STATIC_ASSERT_SIZEOF(s_EventStruct, 52);
+```
+
 ## Enumerators
 Enums are prefixed with `e_` and named according to their purpose in `PascalCase`. Entries are also written in `PascalCase`, prefixed with the enum's name.
 
