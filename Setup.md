@@ -97,7 +97,7 @@ The Makefile includes 8 variables that disables specific aspect of compilation:
 * `SKIP_ASM` - Build all game code excluding any assembly code. This option doesn't generate a binary file as most overlays and the executable still have many pieces of non-decompiled code. (1 = Enabled; 0 = Disabled)
 * `GAME_VERSION` - Specify the version to be work on. (USA = NTSC 1.1 Release, EUR = PAL 1.0 Release, JAP0 = NTSC-J 1.0 Release, JAP1 = NTSC-J 1.1 Release, JAP2 = NTSC-J 1.2 Release)
 
-By default the Makefile will consider the variables `BUILD_*` variables in Additionally the Makefile handles variables that allows to compile specific overlays or set of them:
+By default the Makefile will consider the variables `BUILD_*` variables, however, the Makefile handles variables that allows to specify what overlays or set of them will be only compiled:
 * `EXE` - Build the executable
 * `ENG` - Build the engine (BODYPROG.BIN)
 * `SCR` - Build all screens overlays
@@ -109,6 +109,8 @@ By default the Makefile will consider the variables `BUILD_*` variables in Addit
 * `ITM` - Build the item strings overlays (Only available for the PAL 1.0 release)
 * `MAP` - Build all maps overlays
 * `MXX` - Build an individual or a set of map overlays. For an individual overlay change both XX to the number of the overlay targetting (For example: `M00=1` for `MAP0_S00.BIN`). For a set of map overlays change the second X (For example: `M0X=1` for `MAP0_S00.BIN, MAP0_S01.BIN and MAP0_S02.BIN`).
+
+Multiple overlays can compiled in union, for example by setting: `SCR=1 ENG=1` only screen overlays and the engine will be compiled.
 
 ### Ninja
 
@@ -142,4 +144,4 @@ By default the configuration file will build the executable and all overlays, bu
 * `MAP` - Build all maps overlays
 * `MXX` - Build an individual or a set of map overlays. For an individual overlay change both XX to the number of the overlay targetting (For example: `-set M00` for `MAP0_S00.BIN`). For a set of map overlays change the second X (For example: `-set M0X` for `MAP0_S00.BIN, MAP0_S01.BIN and MAP0_S02.BIN`).
 
-In case of working regenerating the game's assembly or looking for add multiple overlays to the workflow add an `r` at the ending of the input value (For example: `-set M00` will always generate a new `build.ninja` file, then in case of then using `-set M01` will generate a new file without `MAP0_S00`, but in case of using `-set M00` and then `-set M01R` the `ninja.build` will now include both overlays.
+Multiple overlays can compiled in union, for example by setting: `-set SCR ENG` only screen overlays and the engine will be compiled.
