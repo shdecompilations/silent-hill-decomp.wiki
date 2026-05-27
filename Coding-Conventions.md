@@ -1,1 +1,1 @@
-Moved to [docs/Coding Conventions.md](https://github.com/Vatuu/silent-hill-decomp/blob/master/docs/Coding%20Conventions.md)
+Moved to [docs/Coding Conventions.md](https://github.com/Vatuu/silent-hill-decomp/blob/master/docs/Coding%20Conventions.md).
